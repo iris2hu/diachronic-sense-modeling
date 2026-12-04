@@ -58,3 +58,4 @@ To visualize multiple words:
 ```
 python visualize.py alien address
 ```
+This dataset is released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](./LICENSE).
